@@ -1,0 +1,36 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "name": "roundi-contact-form",
+  "framework": "nextjs",
+  "env": {
+    "MAILERLITE_API_KEY": {
+      "description": "MailerLite API Key - Get from https://app.mailerlite.com/integrations/api",
+      "required": true
+    },
+    "MAILERLITE_GROUP_ID": {
+      "description": "MailerLite Enquiries Group ID - Get from https://app.mailerlite.com/subscribers/groups",
+      "required": true
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "ALLOWALL"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
+  ]
+}
