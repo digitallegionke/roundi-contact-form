@@ -23,7 +23,7 @@ Once deployed to Vercel, you can embed the Roundi Contact Form on any website us
 
 ### Method 1: Simple iframe Embed (Recommended)
 
-Copy and paste this iframe anywhere on your website:
+The form now has a transparent background showing only the card. Copy and paste this iframe anywhere on your website:
 
 ```html
 <iframe 
@@ -32,7 +32,7 @@ Copy and paste this iframe anywhere on your website:
   height="800" 
   frameborder="0" 
   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-  style="border: none; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+  style="border: none; background: transparent;">
 </iframe>
 ```
 
@@ -41,12 +41,12 @@ Copy and paste this iframe anywhere on your website:
 For a responsive embed that adjusts to container size:
 
 ```html
-<div style="position: relative; padding-bottom: 100%; height: 0; overflow: hidden; max-width: 600px; margin: 20px auto;">
+<div style="position: relative; padding-bottom: 60%; height: 0; overflow: hidden; max-width: 600px; margin: 20px auto;">
   <iframe 
     src="https://roundi-contact-form.vercel.app" 
     frameborder="0" 
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; border-radius: 8px;">
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; background: transparent;">
   </iframe>
 </div>
 ```
@@ -65,7 +65,7 @@ For Bootstrap 5 projects:
         height="800" 
         frameborder="0" 
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        style="border: none; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+        style="border: none; background: transparent;">
       </iframe>
     </div>
   </div>
@@ -74,23 +74,23 @@ For Bootstrap 5 projects:
 
 ## Custom Styling
 
-You can customize the appearance by wrapping the iframe:
+You can customize the appearance by wrapping the iframe with your own styling:
 
 ```html
 <div style="
   max-width: 600px; 
   margin: 40px auto; 
-  border: 1px solid #e5e7eb; 
+  background: white;
   border-radius: 12px; 
   overflow: hidden; 
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);">
   <iframe 
     src="https://roundi-contact-form.vercel.app" 
     width="100%" 
-    height="820" 
+    height="800" 
     frameborder="0" 
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    style="border: none;">
+    style="border: none; background: transparent;">
   </iframe>
 </div>
 ```
